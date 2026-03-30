@@ -209,4 +209,4 @@ This project — the report and shell scripts — is submitted as academic cours
 
 ---
 
-*VIT Bhopal · Open-Source Software (NGMC) · Capstone Report · 2026*
+*VIT Bhopal · Open-Source Software (NGMC) · Audit Report · 2026*
