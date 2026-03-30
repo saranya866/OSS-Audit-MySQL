@@ -1,6 +1,6 @@
 # 🗄️ The Open-Source Audit: MySQL
 
-> **VIT Bhopal · Open-Source Software (NGMC Course) · Capstone Project**
+> **VIT Bhopal · Open-Source Software (NGMC Course) · Project**
 
 | Field | Details |
 |---|---|
@@ -14,7 +14,7 @@
 
 ## 📖 About This Project
 
-This capstone project is a deep audit of **MySQL** — not just as a database, but as a philosophical and historical artefact. The project examines MySQL's origin story, licensing decisions, community dynamics, Linux footprint, and ethical implications to understand how open-source software works, who it benefits, and what it means for the future of computing.
+This  project is a deep audit of **MySQL** — not just as a database, but as a philosophical and historical artefact. The project examines MySQL's origin story, licensing decisions, community dynamics, Linux footprint, and ethical implications to understand how open-source software works, who it benefits, and what it means for the future of computing.
 
 Alongside the written report, this repository contains **five Bash shell scripts** that demonstrate practical Linux skills, each connecting to MySQL's presence on a Linux system and to the open-source principles explored in this course.
 
